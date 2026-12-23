@@ -1,0 +1,1 @@
+Abre public/index.html para practicar. Para publicar: firebase login, firebase use --add, firebase deploy --only hosting. MIDI y PWA requieren HTTPS o localhost. Los ejercicios son originales; importa MusicXML autorizado. Importador monofónico básico, no conserva silencios ni acordes.
